@@ -15,6 +15,8 @@ Python analysis of insurance claims and customer data: data cleaning, business q
 - The average claim is about $12.44K, significantly above the $10K baseline.
 - Middle-aged customers have the most fraudulent claims (117). This is a count, not a fraud rate.
 - Males have more driver-related claims (284 vs 222), with similar average amounts.
+- ![Monthly claim amount](monthly_claims.png)
+![Fraudulent claims by age group](fraud_by_age.png)
 
 ## Hypothesis tests (5% significance level)
 | Question | Test | Result |
