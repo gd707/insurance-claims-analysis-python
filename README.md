@@ -32,3 +32,5 @@ Python, pandas, NumPy, SciPy, Matplotlib, Jupyter Notebook
 
 ## Files
 - `safeguard_claims_analysis.ipynb`: full analysis with charts
+
+📧 [devenderpr73@gmail.com](mailto:devenderpr73@gmail.com) · 🔗 [LinkedIn](https://www.linkedin.com/in/devenderkumar7)
